@@ -30,6 +30,15 @@ public class Binary_Trees_Pract {
     public static void main(String args[]){
         int nodes[]={1,2,4,-1,-1,5,-1,-1,3,-1,6,-1,-1};
         //pre-order means parent node then left child and then right child
+    //       1
+    //      / \
+    //     2    3          N=NULL
+    //    / \    \
+    //   4   5    6
+    //  / \  / \  / \
+    // N   N N  N  N   N
+    //    
+    //    
         Binary_Tree tree=new Binary_Tree();
         Node root=tree.BuildTree(nodes);
         System.out.println(root.data);
