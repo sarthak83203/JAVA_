@@ -25,6 +25,7 @@ public class Binary_Tree_Traversal {
             newNode.right=BuildTree(nodes);
             return newNode;
         }
+       //========= TC=> O(N)
         public static void preOrder(Node root){
             if(root==null){
                 return;
