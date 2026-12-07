@@ -10,7 +10,7 @@ class Solution {
               //basically minimum number of bucket placed karne he jisse ki 
               //two hamsters can  get feed and and also can share bucket
                 if((i+1<n && s[i+1]=='B') || (i>0 && s[i-1]=='B')){
-                    //iska matlab two hamsters can shar buckets
+                    //iska matlab two hamsters can share buckets
                     continue;
                 }
                 if(i+1<n && s[i+1]=='.'){
