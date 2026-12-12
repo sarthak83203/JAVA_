@@ -17,6 +17,16 @@ import java.util.*;
 class Solution {
 
     //========= Amazon,Google OA Questions============//
+    //YE SAME HE LEVEL ORDER TRAVERSAL KA APPROACH//
+    //Like first add root in the queue
+    //then inside while loop initialize the size 
+    //now abhi jaise jaise left and right add hoge queue me 
+    //uss hisab se size depend karega
+    //like for example 
+    //root ke child 3 and 4 he then 
+    //usse list me dalo and ussike children ko queue me dalo aab loop two times run hoga
+    //and uske children add hote jayege
+    //
 
     public int maxLevelSum(TreeNode root) {
         Queue<TreeNode> q=new LinkedList<>();
