@@ -29,6 +29,9 @@ class Solution {
             for(int i=0;i<size;i++){
                 TreeNode curr=q.remove();
                 int value=maxQ.remove();//previous max nikala 
+                //Inshot Left apna part and right apna part sambhalega
+                //left side apna maximum prev max se compare karega
+                //same for right Side
                 
                 if(curr.val>=value){
                     list.add(curr.val);
