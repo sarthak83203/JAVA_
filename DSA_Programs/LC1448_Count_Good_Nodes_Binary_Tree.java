@@ -16,7 +16,7 @@
 class Solution {
     public int goodNodes(TreeNode root) {
 
-
+  //========== READ QUESTION PROPERLY LITTLE BIT TWISTED WHILE THINKING=============//
     //==============DocuSign,Goldman Sachs,Amazon,Google OA Questions==========//
 
         ArrayList<Integer> list=new ArrayList<>();
